@@ -37,6 +37,18 @@ export const featuredProjects: Project[] = [
     linkLabel: "View product and downloads",
     status: "Released",
   },
+  {
+    title: "RGB Bridge",
+    category: "Windows lighting utility",
+    description:
+      "I built RGB Bridge within a week to sync lighting across MSI and ASUS hardware. Pick Mystic Light or Armoury Crate as the source, and the Windows tray app applies its saved effect to compatible devices from the other brand. You can switch direction from the tray.",
+    tags: ["C#", ".NET Framework 4.8", "RGB sync"],
+    image: "project-rgb.svg",
+    imageAlt: "Two RGB rings showing sync in either direction between Mystic Light and Armoury Crate",
+    href: "https://github.com/soulofswords/mystic-light-to-armoury-crate-and-vice-versa",
+    linkLabel: "View repository",
+    status: "Built within a week",
+  },
 ];
 
 export const selectedProjects: Project[] = [

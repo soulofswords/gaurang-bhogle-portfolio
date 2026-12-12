@@ -44,6 +44,7 @@ import { ProjectVisual } from "./ProjectVisual";
 
 import { Playground } from "./Playground";
 const projects = [
+  featuredProjects[2],
   featuredProjects[0],
   featuredProjects[1],
   selectedProjects[2],
@@ -175,7 +176,7 @@ function App() {
   const visibleProjects =
     expanded || filter !== "All work"
       ? filteredProjects
-      : filteredProjects.slice(0, 4);
+      : filteredProjects.slice(0, 6);
 
   useEffect(() => {
     document.documentElement.dataset.motion = motionOff ? "off" : "on";
@@ -330,9 +331,9 @@ function App() {
                       {item}
                       <span>
                         {item === "All work"
-                          ? "08"
+                          ? "09"
                           : item === "AI & Software"
-                            ? "02"
+                            ? "03"
                             : "06"}
                       </span>
                     </button>
@@ -405,7 +406,7 @@ function App() {
                 {expanded ? "Show selected work" : "More from the workbench"}
                 <span>{expanded ? "−" : "+"}</span>
                 <span className="eyebrow">
-                  {expanded ? "04 SELECTED" : "04 MORE PROJECTS"}
+                  {expanded ? "06 SELECTED" : "03 MORE PROJECTS"}
                 </span>
               </button>
             )}

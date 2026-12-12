@@ -75,12 +75,18 @@ describe("Portfolio visitor flows", () => {
   it("filters projects and expands the complete project collection", async () => {
     mount();
     expect(screen.getAllByRole("button", { name: /^Explore / })).toHaveLength(
-      4,
+      6,
     );
+    const bridge = screen.getByRole("button", { name: "Explore RGB Bridge" });
+    expect(bridge.textContent).toContain("Built within a week");
+    fireEvent.click(bridge);
+    expect(screen.getByRole("link", { name: /View repository/ }).getAttribute("href"))
+      .toBe("https://github.com/soulofswords/mystic-light-to-armoury-crate-and-vice-versa");
+    fireEvent.click(screen.getByRole("button", { name: "Close project details" }));
     fireEvent.click(screen.getByRole("button", { name: /AI & Software/ }));
     await waitFor(() =>
       expect(screen.getAllByRole("button", { name: /^Explore / })).toHaveLength(
-        2,
+        3,
       ),
     );
     expect(
@@ -98,7 +104,7 @@ describe("Portfolio visitor flows", () => {
     );
     await waitFor(() =>
       expect(screen.getAllByRole("button", { name: /^Explore / })).toHaveLength(
-        8,
+        9,
       ),
     );
   });
