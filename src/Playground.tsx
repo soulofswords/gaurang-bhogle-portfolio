@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
-import { ArrowDown, ArrowRight, Pause, Play, X } from "lucide-react";
+import { ArrowDown, ArrowRight, Download, Pause, Play, X } from "lucide-react";
 import { featuredProjects, selectedProjects, type Project } from "./data";
 
 const guides = [
@@ -91,7 +91,11 @@ export function Playground({ motionOff, reducedMotion, toggleMotion, openProject
         <h1>MEET<br /><span className="name-word">GAURANG<span className="name-spark" aria-hidden="true">✳</span></span><span className="title-period">.</span></h1>
         <p>I make things <span className="word-fly">fly</span>, <span className="word-think">think</span> & <span className="word-feel">feel.</span></p>
         <p className="studio-subtitle">Electrical engineering. AI companions. Creative experiments.<br />Come poke around my corner of the internet.</p>
-        <div className="studio-actions"><button className="play-button" onClick={() => setGuide({ index: 0, tour: true })}>Take the studio tour <ArrowRight size={17} /></button><a className="play-button secondary" href="#projects">See the work <ArrowDown size={17} /></a></div>
+        <div className="studio-actions">
+          <button className="play-button" onClick={() => setGuide({ index: 0, tour: true })}>Take the studio tour <ArrowRight size={17} /></button>
+          <a className="play-button secondary" href="#projects">See the work <ArrowDown size={17} /></a>
+          <a className="play-button resume-link" href={`${import.meta.env.BASE_URL}Gaurang-Parag-Bhogle-Resume.pdf`} download>Download Resume <Download size={17} aria-hidden="true" /></a>
+        </div>
       </div>
       <div className="studio-handnote" aria-hidden="true">psst… we’re clickable!<span>↙</span></div>
       {guides.map((item, index) => <button key={item.name} className={`studio-guide guide-${index}`} aria-label={`Meet ${item.name}: ${item.question}`} onClick={() => setGuide({ index, tour: false })} style={{ "--guide-color": item.color, "--bob-delay": `${index * -.8}s` } as CSSProperties}>

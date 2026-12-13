@@ -23,7 +23,9 @@
 .word-fly { background:#ffc6a9; color:#19191e; transform:rotate(-3deg); display:inline-block; }
 .word-think { background:#becbf8; color:#19191e; }
 .word-feel { background:#f8c5db; color:#19191e; border-radius:50%; }
-.studio-actions { display:flex; gap:14px; justify-content:center; }
+.studio-actions { display:flex; flex-wrap:wrap; gap:14px; justify-content:center; }
+.studio-actions .resume-link { background:#c7d1f7; color:#19191e; }
+@media(max-width:900px) { .studio-actions { max-width:420px; margin-inline:auto; } }
 .play-button { display:inline-flex; justify-content:center; align-items:center; gap:14px; padding:14px 22px; font-size:12px; font-weight:800; border:2px solid var(--text); border-radius:100px; background:var(--text); color:var(--bg); box-shadow:3px 4px 0 var(--line); transition:transform .2s,box-shadow .2s; }
 .play-button:hover { transform:translate(-2px,-2px); box-shadow:5px 6px 0 var(--line); }
 .play-button.secondary { color:var(--text); background:var(--bg); }
