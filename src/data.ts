@@ -53,6 +53,18 @@ export const featuredProjects: Project[] = [
 
 export const selectedProjects: Project[] = [
   {
+    title: "cueStack",
+    category: "AI & Productivity",
+    description:
+      "A terminal-inspired task management system that combines natural language input with AI-powered prioritization. Features quick-capture, context-aware suggestions, and keyboard-first navigation for power users.",
+    tags: ["Python", "FastAPI", "SQLite", "AI", "CLI"],
+    image: "project-cuestack.svg",
+    imageAlt: "Diagram of the cueStack task management flow",
+    href: "https://github.com/soulofswords/cuestack",
+    linkLabel: "View repository",
+    status: "Preview",
+  },
+  {
     title: "Smart BMS for EV",
     category: "Battery systems",
     description:
@@ -129,21 +141,6 @@ export const additionalWork = [
     "Early Electronics Lab",
     "Fans, alarms, emergency lights, speakers, visualizers and an E-bike.",
   ],
-];
-
-export const additionalProjects: Project[] = [
-  {
-    title: "cueStack",
-    category: "AI & Productivity",
-    description:
-      "A terminal-inspired task management system that combines natural language input with AI-powered prioritization. Features quick-capture, context-aware suggestions, and keyboard-first navigation for power users.",
-    tags: ["Python", "FastAPI", "SQLite", "AI", "CLI"],
-    image: "project-cuestack.svg",
-    imageAlt: "Diagram of the cueStack task management flow",
-    href: "https://github.com/soulofswords/cuestack",
-    linkLabel: "View repository",
-    status: "Preview",
-  },
 ];
 
 export const experience = [

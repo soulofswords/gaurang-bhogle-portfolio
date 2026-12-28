@@ -418,15 +418,6 @@ function App() {
                   <p>{description}</p>
                 </details>
               ))}
-              {additionalProjects.map((project) => (
-                <details key={project.title}>
-                  <summary>
-                    {project.title}
-                    <Plus size={17} />
-                  </summary>
-                  <p>{project.description}</p>
-                </details>
-              ))}
             </div>
           </section>
 
