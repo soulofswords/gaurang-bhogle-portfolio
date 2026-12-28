@@ -209,9 +209,6 @@ function App() {
   return (
     <MotionConfig reducedMotion={motionOff ? "always" : "user"}>
       <div className="site-shell">
-        <a href="#main-content" className="skip-link">
-          Skip to content
-        </a>
         <motion.div className="reading-progress" style={{ scaleX }} />
         <header className="site-header">
           <a
