@@ -171,7 +171,11 @@ function App() {
       filter === "All work" ||
       (filter === "AI & Software"
         ? featuredProjects.includes(project)
-        : selectedProjects.includes(project)),
+        : filter === "Hardware & Flight"
+          ? selectedProjects.includes(project)
+          : filter === "Personal"
+            ? selectedProjects.some((p) => p === project)
+            : false),
   );
   const visibleProjects =
     expanded || filter !== "All work"
@@ -314,7 +318,7 @@ function App() {
             </Reveal>
             <div className="work-toolbar">
               <div className="filters" aria-label="Filter projects">
-                {["All work", "AI & Software", "Hardware & Flight"].map(
+                {["All work", "AI & Software", "Hardware & Flight", "Personal"].map(
                   (item) => (
                     <button
                       key={item}
@@ -331,7 +335,9 @@ function App() {
                           ? "09"
                           : item === "AI & Software"
                             ? "03"
-                            : "06"}
+                            : item === "Hardware & Flight"
+                              ? "06"
+                              : "01"}
                       </span>
                     </button>
                   ),
