@@ -331,7 +331,7 @@ function App() {
                         {item === "All work"
                           ? "11"
                           : item === "AI & Software"
-                            ? "05"
+                            ? "07"
                             : "06"}
                       </span>
                     </button>
