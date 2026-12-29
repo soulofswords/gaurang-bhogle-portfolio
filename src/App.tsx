@@ -332,9 +332,9 @@ function App() {
                       {item}
                       <span>
                         {item === "All work"
-                          ? "09"
+                          ? "10"
                           : item === "AI & Software"
-                            ? "03"
+                            ? "04"
                             : item === "Hardware & Flight"
                               ? "06"
                               : "01"}

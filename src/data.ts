@@ -50,6 +50,18 @@ export const featuredProjects: Project[] = [
     status: "Preview",
   },
   {
+    title: "pulse-tune",
+    category: "AI & Software",
+    description:
+      "An AI-powered tool to automatically tune and optimize Unreal Engine games, adjusting physics, performance, and gameplay parameters for optimal experience.",
+    tags: ["Unreal Engine", "AI", "Game Optimization", "Physics Tuning", "Machine Learning"],
+    image: "project-pulse-tune.svg",
+    imageAlt: "Diagram showing pulse-tune tuning Unreal Engine performance metrics",
+    href: "https://github.com/soulofswords/pulse-tune",
+    linkLabel: "View repository",
+    status: "In development",
+  },
+  {
     title: "RGB Bridge",
     category: "Windows lighting utility",
     description:
