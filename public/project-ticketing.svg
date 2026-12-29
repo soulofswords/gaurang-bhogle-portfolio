@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">Incubyte event ticketing preview</title>
+  <desc id="desc">A web application diagram showing event booking system architecture with user flow and ticket management.</desc>
+  <rect width="640" height="300" fill="#141721"/>
+  <g stroke="#f59e0b" fill="none" stroke-width="3">
+    <rect x="40" y="50" width="560" height="200" rx="8"/>
+    <path d="M40 90h560"/>
+    <rect x="56" y="58" width="12" height="12" rx="2"/>
+    <rect x="74" y="58" width="12" height="12" rx="2"/>
+    <rect x="92" y="58" width="12" height="12" rx="2"/>
+  </g>
+  <text x="320" y="35" text-anchor="middle" fill="#f59e0b" font-family="monospace" font-size="18">EVENT / BOOK / TICKET</text>
+  <g fill="#f2efe9" font-family="monospace" font-size="14">
+    <text x="68" y="120" fill="#f59e0b">▸ events</text>
+    <text x="68" y="148">▸ seats</text>
+    <text x="68" y="176">▸ payment</text>
+    <text x="68" y="204" fill="#6b7280">└── QR tickets</text>
+    <text x="68" y="232" fill="#f59e0b">▸ check-in</text>
+  </g>
+  <g fill="none" stroke="#6b7280" stroke-width="2">
+    <rect x="500" y="110" width="80" height="60" rx="4"/>
+    <path d="M510 130l20 20 40-40"/>
+  </g>
+  <text x="540" y="195" text-anchor="middle" fill="#6b7280" font-family="monospace" font-size="11">BOOKED</text>
+</svg>

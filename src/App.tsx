@@ -326,10 +326,10 @@ function App() {
                       {item}
                       <span>
                         {item === "All work"
-                          ? "11"
+                          ? "14"
                           : item === "AI & Software"
                             ? "07"
-                            : "06"}
+                            : "07"}
                       </span>
                     </button>
                   ),
