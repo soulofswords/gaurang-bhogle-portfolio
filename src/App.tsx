@@ -47,6 +47,7 @@ const projects = [
   featuredProjects[2],
   featuredProjects[0],
   featuredProjects[1],
+  featuredProjects[3],
   selectedProjects[2],
   selectedProjects[0],
   ...selectedProjects.filter((_, i) => i !== 0 && i !== 2),
