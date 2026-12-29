@@ -73,9 +73,45 @@ export const featuredProjects: Project[] = [
     linkLabel: "View repository",
     status: "Built within a week",
   },
+  {
+    title: "Viceclips",
+    category: "Livestream automation",
+    description:
+      "A Windows pipeline for GTA livestream highlights that captures, adds timed captions, and uploads directly to YouTube Shorts with performance-based clip selection.",
+    tags: ["Python", "GTA", "YouTube", "Automation"],
+    image: "project-viceclips.svg",
+    imageAlt: "Diagram of the Viceclips livestream to YouTube pipeline",
+    href: "https://github.com/soulofswords/Viceclips",
+    linkLabel: "View repository",
+    status: "In development",
+  },
+  {
+    title: "Incubyte - Event Ticketing",
+    category: "Web application",
+    description:
+      "An event ticket booking system built as part of the Incubyte Software Craftsperson Apprenticeship program.",
+    tags: ["Python", "Web", "Apprenticeship"],
+    image: "project-ticketing.svg",
+    imageAlt: "Diagram of the event ticket booking system architecture",
+    href: "https://github.com/soulofswords/Incubyte-Software-Craftsperson-Apprenticeship",
+    linkLabel: "View repository",
+    status: "Apprenticeship",
+  },
 ];
 
 export const selectedProjects: Project[] = [
+  {
+    title: "WallpaperBridge",
+    category: "Phone <-> PC sync",
+    description:
+      "A Windows application that automatically syncs Wallpaper Engine wallpapers to your phone as lock screen or home screen images.",
+    tags: ["C#", "Windows", "Phone", "Automation"],
+    image: "project-wallpaperbridge.svg",
+    imageAlt: "Diagram of the Wallpaper Engine to phone sync pipeline",
+    href: "https://github.com/soulofswords/WallpaperBridge",
+    linkLabel: "View repository",
+    status: "In development",
+  },
   {
     title: "Smart BMS for EV",
     category: "Battery systems",
